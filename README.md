@@ -36,6 +36,8 @@ Published source files are archival copies with asset and operational configurat
 
 ## Independent Chain Research and Development
 
+- [Multi-Device Mining Architecture — Dedicated Miner, Desktop, Android](docs/multi-device-mining-architecture.md) (implementation specification; not yet operational)
+
 - [Mathematical State Transitions and Validation Rules](docs/independent-chain-mathematical-spec.md)
 - [Node Configuration, Three-Node Synchronization and Validation](https://github.com/Orqube/orqube-development-archive/issues/2)
 
