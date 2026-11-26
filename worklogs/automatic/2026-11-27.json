@@ -1,0 +1,18 @@
+[
+  {
+    "commit": "457bf7682596b2daa2564a4a2998b24cea179941",
+    "subject": "Document multi-device mining architecture and verification gates",
+    "committed_at": "2026-11-27T08:05:27+09:00",
+    "files": [
+      "docs/multi-device-mining-architecture.md"
+    ]
+  },
+  {
+    "commit": "7438d1d632429249b20364b7cf48b792b11bc843",
+    "subject": "Link multi-device mining architecture from archive README",
+    "committed_at": "2026-11-27T08:05:34+09:00",
+    "files": [
+      "README.md"
+    ]
+  }
+]
