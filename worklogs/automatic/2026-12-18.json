@@ -38,5 +38,21 @@
     "files": [
       "README.md"
     ]
+  },
+  {
+    "commit": "e4dbba965429227869703cf4d6f29908531fa53f",
+    "subject": "docs: publish stage 34 OPN approved round supervisor verification",
+    "committed_at": "2026-12-18T05:30:52+09:00",
+    "files": [
+      "docs/vaerun-opn-stage-34-2026-12-18.md"
+    ]
+  },
+  {
+    "commit": "f863a68f053f0696be7aabf6721f38b3442b92dd",
+    "subject": "docs: link stage 34 OPN verification from archive homepage",
+    "committed_at": "2026-12-18T05:31:01+09:00",
+    "files": [
+      "README.md"
+    ]
   }
 ]
