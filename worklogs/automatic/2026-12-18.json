@@ -14,5 +14,13 @@
     "files": [
       "docs/vaerun-opn-verification-2026-12-18.md"
     ]
+  },
+  {
+    "commit": "ed845bfa790a83ec6b1ceff86dae5f6f10e2179a",
+    "subject": "docs: link VAERUN OPN and OQL engineering records on archive homepage",
+    "committed_at": "2026-12-18T05:08:42+09:00",
+    "files": [
+      "README.md"
+    ]
   }
 ]
