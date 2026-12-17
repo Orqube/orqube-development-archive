@@ -1,0 +1,10 @@
+[
+  {
+    "commit": "599be7cb076816e639cba0a424a099bc5121b9bd",
+    "subject": "docs: publish VAERUN and OPN common-network development record through stage 32",
+    "committed_at": "2026-12-18T05:08:06+09:00",
+    "files": [
+      "docs/vaerun-opn-development-2026-12-18.md"
+    ]
+  }
+]
