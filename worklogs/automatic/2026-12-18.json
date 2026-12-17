@@ -6,5 +6,13 @@
     "files": [
       "docs/vaerun-opn-development-2026-12-18.md"
     ]
+  },
+  {
+    "commit": "abb1deea0417f82e6cc9bce591758a55d37c4491",
+    "subject": "docs: archive selected stage 32 verification evidence and SHA-256 fingerprints",
+    "committed_at": "2026-12-18T05:08:28+09:00",
+    "files": [
+      "docs/vaerun-opn-verification-2026-12-18.md"
+    ]
   }
 ]
