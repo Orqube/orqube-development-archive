@@ -54,5 +54,21 @@
     "files": [
       "README.md"
     ]
+  },
+  {
+    "commit": "6bb8f57cde16e0641b67f32a5cba240b7b505b5e",
+    "subject": "docs: publish stage 35 authenticated approval discovery verification",
+    "committed_at": "2026-12-18T05:38:57+09:00",
+    "files": [
+      "docs/vaerun-opn-stage-35-2026-12-18.md"
+    ]
+  },
+  {
+    "commit": "755fe4fca1b537a54facf092e524981f2f4e1b70",
+    "subject": "docs: link stage 35 OPN verification from archive homepage",
+    "committed_at": "2026-12-18T05:39:05+09:00",
+    "files": [
+      "README.md"
+    ]
   }
 ]
