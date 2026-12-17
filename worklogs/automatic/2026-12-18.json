@@ -22,5 +22,21 @@
     "files": [
       "README.md"
     ]
+  },
+  {
+    "commit": "ebb6753df044d7157aab601844b501bf3d1d00f8",
+    "subject": "docs: publish OPN stage 33 guarded connection launcher verification",
+    "committed_at": "2026-12-18T05:13:28+09:00",
+    "files": [
+      "docs/vaerun-opn-stage-33-2026-12-18.md"
+    ]
+  },
+  {
+    "commit": "18cd684cebab64da7b9275fccf88a12644061bac",
+    "subject": "docs: link stage 33 OPN verification from public archive homepage",
+    "committed_at": "2026-12-18T05:13:36+09:00",
+    "files": [
+      "README.md"
+    ]
   }
 ]
