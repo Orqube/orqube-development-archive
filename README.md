@@ -12,6 +12,7 @@ Safe Companion · Community · Mining · Staking · Games · Token Studio · Mar
 
 ORQUBE is developing VAERUN, an independent blockchain research network, and OPN (ORQUBE Private Network), an authenticated application-level private communication prototype using OQL policy integration. Our development record separates implemented code, internal automated tests, and physical-device or production verification.
 
+- [Stage 35 — Authenticated Approved-Round Discovery, 171/171 tests passed (English / 한국어)](docs/vaerun-opn-stage-35-2026-12-18.md)
 - [Stage 34 — Approved Round Supervisor, 169/169 tests passed (English / 한국어)](docs/vaerun-opn-stage-34-2026-12-18.md)
 - [Stage 33 — Guarded Connection Launcher, 167/167 tests passed (English / 한국어)](docs/vaerun-opn-stage-33-2026-12-18.md)
 - [VAERUN Common Development Network & OPN Private Network — Stage 32 (English / 한국어)](docs/vaerun-opn-development-2026-12-18.md)
