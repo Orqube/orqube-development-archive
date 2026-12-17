@@ -8,6 +8,16 @@ Safe Companion · Community · Mining · Staking · Games · Token Studio · Mar
 - Contact: koreapadosori@gmail.com
 - Archive organization and GitHub publication date: October 24, 2026
 
+## VAERUN Independent Blockchain · OPN Private Network · OQL
+
+ORQUBE is developing VAERUN, an independent blockchain research network, and OPN (ORQUBE Private Network), an authenticated application-level private communication prototype using OQL policy integration. Our development record separates implemented code, internal automated tests, and physical-device or production verification.
+
+- [VAERUN Common Development Network & OPN Private Network — Stage 32 (English / 한국어)](docs/vaerun-opn-development-2026-12-18.md)
+- [Stage 32 Engineering Verification — 165/165 recorded automated tests, selected test output and SHA-256 evidence](docs/vaerun-opn-verification-2026-12-18.md)
+- [OQL Developer Portal](https://oql.orqubic.com/) · [OPN Development History](https://oql.orqubic.com/manuals/opn-development.html) · [VAERUN Explorer](https://chain.orqubic.com/)
+
+**Status (2026-12-18 KST):** development-environment prototypes and tests; physical PC/mobile LTE/WAN network and native OQL transport remain unverified. This is not a mainnet launch announcement.
+
 ## ULLIM and ULLIM Korean Word Processor
 
 We document the development of the ORQUBE document editor, including the scope of security measures implemented and verified.
