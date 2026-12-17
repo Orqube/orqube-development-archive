@@ -70,5 +70,21 @@
     "files": [
       "README.md"
     ]
+  },
+  {
+    "commit": "5cc03cbd172ebfad679ee86b0a54812814456f27",
+    "subject": "docs: publish stage 36 bounded approved scheduling verification",
+    "committed_at": "2026-12-18T05:56:45+09:00",
+    "files": [
+      "docs/vaerun-opn-stage-36-2026-12-18.md"
+    ]
+  },
+  {
+    "commit": "cbcc45e7dac303e1294fbee5a0c37e11a53d7d02",
+    "subject": "docs: link stage 36 OPN verification from archive homepage",
+    "committed_at": "2026-12-18T05:56:53+09:00",
+    "files": [
+      "README.md"
+    ]
   }
 ]
