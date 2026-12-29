@@ -1,0 +1,10 @@
+[
+  {
+    "commit": "14eb188ce13586801fe7857b6d08aa0799784394",
+    "subject": "docs: publish Bitcoin and VAERUN technical comparison and verification status",
+    "committed_at": "2026-12-30T02:41:37+09:00",
+    "files": [
+      "docs/blockchain/VAERUN_BITCOIN_TECHNICAL_COMPARISON_2026-12-30_KO.md"
+    ]
+  }
+]
